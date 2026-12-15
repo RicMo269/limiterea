@@ -7,3 +7,8 @@ Version 2.2: große goldene Punktanzeige, Auszeichnungskacheln mit Tageslimits, 
 
 ## Version 2.3
 Pack-specific optional forecast date and minimum stock; automatic estimates from logged consumption since purchase. Pack cards first, finances last. Existing local storage key retained.
+
+## Version 2.4
+- Raised mint consumption button with press feedback.
+- Empty-pack panel with local Smoker artwork and animated smoke; undo restores the button.
+- Reduced-motion preference respected.
