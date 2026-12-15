@@ -1,15 +1,2 @@
-# LimiTerea
-
-Private, lokal speichernde Web-App zur Konsum- und Ausgabenkontrolle.
-
-## GitHub Pages
-1. Repository `limiterea` erstellen (Public, ohne Initialdateien).
-2. Alle Dateien aus diesem Ordner direkt ins Hauptverzeichnis hochladen (Add file → Upload files → Commit changes).
-3. Settings → Pages → Build and deployment → Deploy from a branch → main → / (root) → Save.
-4. Nach erfolgreichem Deployment die unter Pages angezeigte URL öffnen.
-5. iPhone: Safari → Teilen → Zum Home-Bildschirm → Hinzufügen.
-
-## Nutzung
-Zuerst Einstellungen speichern und eine vorhandene Schachtel mit tatsächlichem Kaufdatum, Preis und anfänglichem Restbestand erfassen. Bereits vor der Erfassung verbrauchte Sticks werden nicht rückwirkend gezählt. Danach jeden Stick per Button erfassen. Bei mehreren offenen Schachteln wird die älteste zuerst verwendet. Ein Zeitraum endet nicht automatisch; nach Ablauf kann ein neuer Zeitraum ab heute gestartet werden. Das Schachtellimit gilt für den gesamten ausgewählten Zeitraum, das Freizeitbudget wird anteilig aus dem Wochenbudget berechnet. Andere Freizeitausgaben werden nicht erfasst. JSON regelmäßig exportieren. Import ersetzt vorhandene Daten nach Bestätigung. Browser und installierte Web-App können getrennte Speicher haben; keine Synchronisierung. Offline nach erfolgreichem erstmaligem Laden und Cache-Aufbau.
-
-Keine medizinische Empfehlung. Persönliche Limits sind keine gesundheitlich sicheren Mengen.
+# LimiTerea 2.0
+Alle Dateien direkt im bestehenden GitHub-Repository ersetzen. GitHub Pages bleibt unverändert. Vorher JSON-Sicherung aus Version 1 exportieren. Version 1 Daten werden beim ersten Start gelesen, Version 2 separat gespeichert. Alte Schachteln brauchen ein neues Ziel-Enddatum; alte pauschale Budgets werden nicht automatisch übernommen. Woche = Montag bis Sonntag, Monat = Kalendermonat. Budgets gelten exakt für den gewählten Datumsbereich, keine automatische anteilige Übertragung. Käufe werden nach Kaufdatum, Konsum nach Eintragsdatum ausgewertet. Offline nach erfolgreichem ersten Online-Aufruf. Safari-Daten können vom Betriebssystem gelöscht werden; regelmäßig exportieren.
