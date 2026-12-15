@@ -4,3 +4,6 @@ Alle Dateien direkt im bestehenden GitHub-Repository ersetzen. GitHub Pages blei
 Version 2.1: responsive Felder, kompakte Finanzbearbeitung, Tagespunkte. Punkte bei mehreren Schachteln einmalig der ersten genutzten Schachtel zugeordnet. Nulltage manuell bestätigen. Speicherformat v2 bleibt erhalten.
 
 Version 2.2: große goldene Punktanzeige, Auszeichnungskacheln mit Tageslimits, Live-Tageswarnungen, größere Schachtel-Smileys. Bei mehreren offenen Schachteln wird die zuletzt heute genutzte, sonst die zuletzt angelegte Schachtel hervorgehoben. Speicherformat unverändert.
+
+## Version 2.3
+Pack-specific optional forecast date and minimum stock; automatic estimates from logged consumption since purchase. Pack cards first, finances last. Existing local storage key retained.
