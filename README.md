@@ -12,3 +12,6 @@ Pack-specific optional forecast date and minimum stock; automatic estimates from
 - Raised mint consumption button with press feedback.
 - Empty-pack panel with local Smoker artwork and animated smoke; undo restores the button.
 - Reduced-motion preference respected.
+
+## Version 2.5
+Customizable dashboard order, touch/mouse drag handles, arrow controls, reset and JSON backup support.
