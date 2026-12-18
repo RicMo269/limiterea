@@ -42,3 +42,5 @@ button.primary.smoke-button:active:not(:disabled){transform:translateY(4px);box-
 .feedback-settings .feedback-choice input{width:18px;height:18px;flex:0 0 18px;margin:0;accent-color:#83dbb2}
 .feedback-settings .feedback-row{display:flex;align-items:center;justify-content:space-between;gap:10px}
 .feedback-settings .feedback-row button{flex:0 0 auto;padding:7px 12px}
+
+#stats-range{margin-top:12px} #stats-times[hidden]{display:none} #stats-range input{min-width:0;width:100%} #stats-range .feedback-choice input{width:auto}
