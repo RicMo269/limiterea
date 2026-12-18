@@ -29,3 +29,5 @@ button.primary.smoke-button:active:not(:disabled){transform:translateY(4px);box-
 
 /* 2.5.5: proportional timeline */
 .timeline-svg{display:block;max-width:none;overflow:visible}.timeline-axis{stroke:var(--accent);stroke-width:3}.timeline-guide{stroke:var(--muted);stroke-width:1;stroke-dasharray:2 3;opacity:.5}.timeline-dot{fill:var(--accent)}.timeline-clock,.timeline-gap-label{text-anchor:middle;font-size:11px;fill:#f4f8f6}.timeline-gap-label{fill:var(--accent)}.timeline-scroll{padding:10px 0;overscroll-behavior-x:contain}.timeline details{margin-bottom:14px}
+
+.reward-details{margin-top:16px}.reward-details[open]>summary{margin-bottom:14px}.reward-details .award-grid{margin-top:8px}
