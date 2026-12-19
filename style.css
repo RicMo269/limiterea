@@ -44,3 +44,4 @@ button.primary.smoke-button:active:not(:disabled){transform:translateY(4px);box-
 .feedback-settings .feedback-row button{flex:0 0 auto;padding:7px 12px}
 
 #stats-range{margin-top:12px} #stats-times[hidden]{display:none} #stats-range input{min-width:0;width:100%} #stats-range .feedback-choice input{width:auto}
+.day-manager{margin-top:14px}.day-choice{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid rgba(128,128,128,.2)}.day-choice input[type=checkbox]{width:22px;height:22px;flex:none;accent-color:#b69af4}.day-choice:has(input:checked) strong{color:#b69af4}.day-choice small{display:block}.day-manager>small{margin-bottom:8px}
